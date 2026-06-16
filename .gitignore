@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# QGIS
+*.qgz~
+*.qgs~
+*.qgd
+*.qgd-wal
+*.qgd-shm
+*.qgz.lock
+.qgis/
+
+# PostgreSQL / PostGIS local dumps
+*.dump
+*.backup
+*.sql.gz
+pgdata/
+postgres-data/
+
+# GIS temporary files
+*.shp.xml
+*.cpg~
+*.dbf~
+*.gpkg-wal
+*.gpkg-shm
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Generated archives
+*.zip
+*.7z
